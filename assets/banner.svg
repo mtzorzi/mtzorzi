@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-labelledby="title desc">
+  <title id="title">Marcelo Tomiello Zorzi</title>
+  <desc id="desc">Platform Engineering · Agentic AI · Cloud Native. A network of connected storage nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25">
+      <stop stop-color="#091427"/>
+      <stop offset="1" stop-color="#102b45"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 0 72 42M0 42 72 0" stroke="#80bcdf" opacity=".1" fill="none"/>
+    </pattern>
+    <g id="node" stroke="#63dbd4" stroke-linejoin="round" stroke-width="1.6">
+      <path d="M-26 0 0-15 26 0 26 13 0 28-26 13Z" fill="#163f56"/>
+      <path d="M-26 0 0 15 26 0 0-15Z" fill="#236277"/>
+      <path d="M0 15V28"/>
+    </g>
+  </defs>
+  <rect width="1200" height="272" rx="16" fill="url(#bg)"/>
+  <path fill="url(#grid)" d="M756 0H1184Q1200 0 1200 16V256Q1200 272 1184 272H756Z"/>
+  <g fill="none" stroke="#52b8c8" stroke-width="2">
+    <path d="M792 126 972 21 1152 126 972 231Z" opacity=".45"/>
+    <path d="M864 84 1080 210M864 210 1080 84M972 21V231"/>
+  </g>
+  <g xmlns:xlink="http://www.w3.org/1999/xlink">
+    <use xlink:href="#node" x="864" y="76"/>
+    <use xlink:href="#node" x="1080" y="76"/>
+    <use xlink:href="#node" x="864" y="202"/>
+    <use xlink:href="#node" x="1080" y="202"/>
+    <use xlink:href="#node" x="972" y="151"/>
+    <use xlink:href="#node" x="972" y="130"/>
+    <use xlink:href="#node" x="972" y="109"/>
+  </g>
+  <g fill="#89f3dc">
+    <circle cx="972" cy="21" r="5"/>
+    <circle cx="972" cy="231" r="5"/>
+    <rect x="60" y="58" width="58" height="5" rx="2"/>
+  </g>
+  <g font-family="Arial, Liberation Sans, sans-serif">
+    <text x="58" y="139" font-size="56" font-weight="700" fill="#f5f9ff">Marcelo Tomiello Zorzi</text>
+    <text x="60" y="195" font-size="28" fill="#9edeeb">Platform Engineering · Agentic AI · Cloud Native</text>
+  </g>
+</svg>
